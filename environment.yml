@@ -1,0 +1,14 @@
+name: refcons
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python>=3.9
+  - pip
+  - minimap2>=2.24
+  - samtools>=1.17
+  - bcftools>=1.17     # >=1.10 required for 'consensus --mask-with'
+  - streamlit>=1.30
+  - pandas
+  - pytest

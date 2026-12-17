@@ -1,0 +1,16 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+refcons_results/
+run_*/
+*.bam
+*.bai
+*.fastq
+*.fastq.gz
+*.fq.gz
+
+# keep the small simulated example data
+!example_data/**

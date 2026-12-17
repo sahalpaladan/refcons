@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "refcons"
+version = "0.1.0"
+description = "Reference-guided consensus from Nanopore reads, built from aligned reads only (low coverage masked as N)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Your Name" }]
+keywords = ["bioinformatics", "nanopore", "consensus", "reference-guided", "virus", "genomics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = []  # core is pure Python; external tools come from conda (see environment.yml)
+
+[project.optional-dependencies]
+app = ["streamlit>=1.30", "pandas"]
+dev = ["pytest"]
+
+[project.scripts]
+refcons = "refcons.cli:main"
+refcons-app = "refcons.cli:app_main"
+refcons-example = "refcons.example:main"
+refcons-validate = "refcons.validate:main"
+
+[project.urls]
+Homepage = "https://github.com/YOUR-USERNAME/refcons"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

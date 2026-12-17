@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "refcons: reference-guided consensus from Nanopore reads, built from aligned reads only"
+version: 0.1.0
+date-released: 2026-12-17
+authors:
+  - family-names: "Paladan"
+    given-names: "Sahal"
+repository-code: "https://github.com/sahalpaladan/refcons"
+license: MIT
+keywords:
+  - reference-guided consensus
+  - nanopore
+  - consensus
