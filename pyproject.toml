@@ -9,7 +9,7 @@ description = "Reference-guided consensus from Nanopore reads, built from aligne
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Your Name" }]
+authors = [{ name = "Sahal Paladan" }]
 keywords = ["bioinformatics", "nanopore", "consensus", "reference-guided", "virus", "genomics"]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -30,7 +30,7 @@ refcons-example = "refcons.example:main"
 refcons-validate = "refcons.validate:main"
 
 [project.urls]
-Homepage = "https://github.com/YOUR-USERNAME/refcons"
+Homepage = "https://github.com/sahalpaladan/refcons"
 
 [tool.setuptools.packages.find]
 where = ["src"]
